@@ -1,0 +1,10 @@
+# Bỏ qua toàn bộ thư mục dữ liệu (raw, processed, scaler)
+data/
+
+# Tệp nén & tệp tạm hệ thống / Jupyter / Colab
+*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

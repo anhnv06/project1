@@ -1,0 +1,16 @@
+Fold,Group,N_Samples,Attack_Counts
+1,benign,500,{'Benign': 500}
+1,less_rare,500,"{'Exploits': 177, 'Fuzzers': 125, 'Generic': 93, 'Reconnaissance': 72, 'DoS': 33}"
+1,very_rare,500,"{'Analysis': 189, 'Backdoor': 179, 'Shellcode': 118, 'Worms': 14}"
+2,benign,500,{'Benign': 500}
+2,less_rare,500,"{'Exploits': 177, 'Fuzzers': 125, 'Generic': 93, 'Reconnaissance': 72, 'DoS': 33}"
+2,very_rare,500,"{'Analysis': 190, 'Backdoor': 179, 'Shellcode': 118, 'Worms': 13}"
+3,benign,500,{'Benign': 500}
+3,less_rare,500,"{'Exploits': 177, 'Fuzzers': 125, 'Generic': 93, 'Reconnaissance': 72, 'DoS': 33}"
+3,very_rare,500,"{'Analysis': 190, 'Backdoor': 179, 'Shellcode': 118, 'Worms': 13}"
+4,benign,500,{'Benign': 500}
+4,less_rare,500,"{'Exploits': 177, 'Fuzzers': 125, 'Generic': 93, 'Reconnaissance': 72, 'DoS': 33}"
+4,very_rare,500,"{'Analysis': 190, 'Backdoor': 179, 'Shellcode': 117, 'Worms': 14}"
+5,benign,500,{'Benign': 500}
+5,less_rare,500,"{'Exploits': 177, 'Fuzzers': 125, 'Generic': 93, 'Reconnaissance': 72, 'DoS': 33}"
+5,very_rare,500,"{'Analysis': 190, 'Backdoor': 179, 'Shellcode': 117, 'Worms': 14}"
